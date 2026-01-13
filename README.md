@@ -15,14 +15,11 @@
 
 ### 👨‍💻 About Me
 
-- 🔭 I'm currently working on **Sefim+ Cloud Platform** at KVY Yazılım
-- 🌱 I'm currently learning **Machine Learning, XGBoost, LightGBM, Advanced Data Science**
-- 🎓 Pursuing **M.Sc. in Computer Engineering** at Konya Technical University
-- 📜 Recently completed **Miuul Machine Learning Bootcamp**
 - 💼 5 years of experience in **Full-Stack Development** with **.NET ecosystem**
 - 🏗️ Specialized in **Microservices Architecture, Docker, and Cloud Technologies**
-- 📊 Passionate about **Data Analysis, ML Models, and Stock Market Prediction**
-- 💬 Ask me about **.NET Core, C#, Python, Docker, React, Machine Learning**
+- 📊 Passionate about **Data Science, ML Models, and Stock Market Prediction**
+- 🌱 Currently exploring **XGBoost, LightGBM, and Advanced ML techniques**
+- 💬 Ask me about **.NET Core, C#, Python, Docker, React, Vue, Machine Learning**
 - 📫 How to reach me **hoztekin81@hotmail.com**
 
 ---
