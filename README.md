@@ -22,6 +22,7 @@
 <p align="left">
 <a href="https://linkedin.com/in/halil-o-a3a75b233" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="halil-oztekin" height="30" width="40" /></a>
 <a href="https://github.com/hoztekin" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" alt="hoztekin" height="30" width="40" /></a>
+<a href="https://www.kaggle.com/haliloztekin" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" alt="haliloztekin" height="30" width="40" /></a>
 <a href="mailto:hoztekin81@hotmail.com" target="blank"><img align="center" src="https://upload.wikimedia.org/wikipedia/commons/4/4e/Mail_%28iOS%29.svg" alt="email" height="30" width="40" /></a>
 </p>
 
