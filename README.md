@@ -15,7 +15,6 @@
 
 ### 👨‍💻 About Me
 
-- 💼 5 years of experience in **Full-Stack Development** with **.NET ecosystem**
 - 🏗️ Specialized in **Microservices Architecture, Docker, and Cloud Technologies**
 - 📊 Passionate about **Data Science, ML Models, and Stock Market Prediction**
 - 🌱 Currently exploring **XGBoost, LightGBM, and Advanced ML techniques**
@@ -94,33 +93,6 @@
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs?username=hoztekin&show_icons=true&theme=dark&locale=en&layout=compact" alt="hoztekin" />
 </p>
-
----
-
-### 🏆 Featured Projects:
-
-#### 💼 Enterprise Applications
-- **Sefim+ Cloud Platform** - Microservices-based ERP system with Docker
-- **CorxorB2B** - .NET 10 B2B API with comprehensive CI/CD pipeline
-
-#### 🤖 Machine Learning & Data Science
-- **[ExchangeTracker](https://github.com/hoztekin/ExchangeTracker)** - Stock market prediction with ML models
-- **Haier Datathon 2025** - Sales forecasting using XGBoost & LightGBM ensembles
-- **RFM Analysis & CLTV Prediction** - Customer segmentation and lifetime value modeling
-
-#### 🚀 API & Backend Development
-- **[MiniRestApiSwagger](https://github.com/hoztekin/MiniRestApiSwagger)** - RESTful API with Swagger documentation
-- **Authentication Systems** - JWT-based secure authentication implementations
-
----
-
-### 📈 Recent Activity:
-
-- 🔨 Working on microservices architecture for Sefim+ Platform
-- 🧠 Developing ML models for stock market prediction
-- 🐳 Implementing CI/CD pipelines with GitHub Actions and Docker
-- 📊 Participating in Haier Europe Datathon 2025
-- 🎓 Advancing knowledge in Deep Learning and Neural Networks
 
 ---
 
